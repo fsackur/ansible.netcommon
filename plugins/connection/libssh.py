@@ -432,6 +432,7 @@ class Connection(ConnectionBase):
                 password=self.get_option("password"),
                 password_prompt=self.get_option("password_prompt"),
                 private_key=private_key,
+                private_key_password=self.get_option("password"),
                 timeout=self._play_context.timeout,
                 port=port,
                 **ssh_connect_kwargs,
